@@ -1,0 +1,11 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj268Uy4fiJKm6rNret4",
+  "description": "Points the app at the Tigers Gym website (https://www.tigersgym.nl/) and gives it the site's favicon (the boxing gloves) as its launcher icon, on the site's yellow. Also fills in `readme.yml` and adds a phone-size screenshot.",
+  "testing": [
+    "Open the app: the Tigers Gym home page loads full screen.",
+    "Look at the launcher icon: black boxing gloves on a yellow background, matching the website's favicon.",
+    "Tap a link inside the site (e.g. the menu): it opens in the app. Press Back: it goes back in the page, then leaves the app.",
+    "Turn off the network and open the app: the retry screen shows; turn it on and tap Retry: the page loads."
+  ]
+}

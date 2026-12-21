@@ -1,0 +1,8 @@
+{
+  "type": "llm",
+  "session": "https://claude.ai/code/session_011Hqj23H54oSXrMc4dm2b9A",
+  "description": "Shrinks the black boxing gloves in the launcher icon so they sit well inside the yellow circle instead of touching its edge.",
+  "testing": [
+    "Look at the launcher icon (and the icon in AppHub): the black boxing gloves sit well inside the yellow circle, with clear yellow margin all round."
+  ]
+}

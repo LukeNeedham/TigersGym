@@ -4,6 +4,6 @@
   "description": "Shrinks the black boxing gloves in the launcher icon so they sit well inside the yellow circle instead of touching its edge.",
   "testing": [
     "Look at the launcher icon (and the icon in AppHub): the black boxing gloves sit well inside the yellow circle, with clear yellow margin all round.",
-    "Open this PR's description: the \"App icon\" block shows the icon from main on the left and the new icon on the right."
+    "Open this PR in AppHub: the changed previews have an \"App icon\" entry with the icon from main and the new one side by side; click it to view it full screen and swipe between them."
   ]
 }
